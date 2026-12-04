@@ -1,0 +1,17 @@
+JARVIS - ki vabe chalabe
+========================
+
+1. setup.bat e DOUBLE-CLICK korun
+2. Security warning ele "Run" press korun
+3. Python na thakle auto install hobe (internet lagbe)
+4. .env Notepad e khulbe - GROQ_API_KEY and GEMINI_API_KEY bosan
+5. Save + Close - JARVIS auto start hobe
+
+API key (free):
+  Groq:   https://console.groq.com/keys
+  Gemini: https://aistudio.google.com/apikey
+
+Porer bar: run.bat double-click
+
+Jodi Python install er por o na pay:
+  PC Restart din, tarpor abar setup.bat chalan.

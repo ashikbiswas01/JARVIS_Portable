@@ -1,0 +1,36 @@
+# Secrets & local config
+.env
+*.key
+*secret*
+sk-*.txt
+mstrl_*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Logs & data
+logs/
+*.log
+data/*.db
+data/*.sqlite*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.egg-info/
+uv.lock
